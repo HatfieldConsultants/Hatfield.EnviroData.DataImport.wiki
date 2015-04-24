@@ -22,7 +22,7 @@ Welcome to the Hatfield.DataImport wiki!
 
 * IDataSource
 
- *   
+ * This interface represents the type of data coming in (CSV, API, FTP, etc.)
 
 * IImporterFactory
 
