@@ -34,12 +34,20 @@ Welcome to the Hatfield.DataImport wiki!
 
 * IExtractConfiguration
 
- * Contains properties, a property parser and a value assigner to map it back to the domain
+ * Contains properties, a property parser and a value assigner (see below)
 
 * IValueAssigner
+ 
+ * Set up to assign extracted values back to the domain
 
 * IParser
 
+ * For parsing the received data object, at a specified location within the object
+
 * IDataSourceLocation
 
+ * Helps specify where exactly the data should be extracted from; for example, CSV implementation might specify row 5, column 4
+
 * ICriteria
+
+ * Rules that need to be met by the extracted object
