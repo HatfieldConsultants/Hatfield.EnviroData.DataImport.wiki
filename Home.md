@@ -25,10 +25,16 @@ Welcome to the Hatfield.DataImport wiki!
  * This interface represents the type of data coming in (CSV, API, FTP, etc.)
 
 * IImporterFactory
+ 
+ * Used to build an implementation of an importer
 
 * IDataImporter
 
+ * Main 'working' interface that contains the extractor as well as implementation-specific `ICriteria` and `IConfiguration`
+
 * IExtractConfiguration
+
+ * Contains properties, a property parser and a value assigner to map it back to the domain
 
 * IValueAssigner
 
