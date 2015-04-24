@@ -2,12 +2,12 @@ Welcome to the Hatfield.DataImport wiki!
 
 ## Requirement
 * Standalone system
-* Multiple input source
+* Multiple input sources
 * Data Storage independent
 * Domain independent
 * Expandable to multiple domains
-* Scalable to handle higher volume
-* Configurable(Possible)
+* Scalable to handle higher volumes of incoming data
+* Configurable
 
 
 ***
@@ -18,7 +18,11 @@ Welcome to the Hatfield.DataImport wiki!
 
 * IDataToImport
 
+ * Contains all incoming data as a single object (for example, in the case of a CSV file a `string [][]` )
+
 * IDataSource
+
+ *   
 
 * IImporterFactory
 
